@@ -1,1 +1,1 @@
-hola hoal
+A continuacion se muestra el procedimiento de la creacion del tablero de salarios
