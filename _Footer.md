@@ -129,8 +129,11 @@ Tipo de variable: Texto
 ## Variables Modeladas
 
 * Salario_Anual_2:	Para llegar a esta variable que nos estandariza todos los salarios a pesos colombianos se tuvo que realizar tres pasos intermedios. El primero para todos los valores en EUROS y Dólares que fueran menores a 900 se multiplicaron por 1000. Luego se multiplicaron los salarios por la TRM del día 13 de febrero de 2022 y finalmente se dividió el resultado por 1000 para obtener números más pequeños. Abajo se encuentra el paso a paso.
-* Compensacion_2:	Se realiza el mismo procedimiento que con salario_anual_2 solo que ahora con el campo de compensaciones 
-* Salario+compensaciones:	Las la suma de los dos campos anteriores
+Tipo de variable: Numérica
+* Compensacion_2:	Se realiza el mismo procedimiento que con salario_anual_2 solo que ahora con el campo de compensaciones
+Tipo de variable: Numérica 
+* Salario+compensaciones:	Las la suma del resultado de los dos campos anteriores
+Tipo de variable: Numérica
 
 
 ## paso a paso para actualizar los datos
@@ -143,15 +146,15 @@ Procedimientos de limpieza y modelado
 2.	Se eliminan los salarios que no se puedan estandarizar, es decir, los que no tengan un “Currency” y “Currency Other para realizar la conversión. Es decir que en “Currency” tengan Other y que “Currency Other” no tengan un tipo de moneda.
 3.	Se estandarizan las monedas que están en el campo “Currency – other”. 
 Ejemplo si la persona coloca “American Dollars” o “ Argentine Pesos” se deben cambias por “USD” y “ARS”
-4.	Para los valores en dólares o en euros que se encuentren de bajo de los 900 se asumen que se debe multiplicar por 1000, por eso se encuentra una fórmula intermedia que realiza este calculo.
-![](https://github.com/alejamatu03/Salario/blob/main/punto4.png)
+4.	Para los valores en dólares o en euros que se encuentren de bajo de los 900 se asumen que se debe multiplicar por 1000, por eso se encuentra una fórmula intermedia que realiza este calculo.\
+![](https://github.com/alejamatu03/Salario/blob/main/punto4.png)\
  
 5.	En tableu, para estandarizar las monedas a pesos colombianos se encuentran la siguiente formula, la cual se debe añadir si entra una moneda nueva 
-Para realizar la formula se debe buscar en internet la tasa de cambio a Cop de cada moneda como se muestra a continuación 
+Para realizar la formula se debe buscar en internet la tasa de cambio a Cop de cada moneda como se muestra a continuación \
  
-
-6.	Para el campo de país y ciudad, Tableau nos da unas sugerencias de cuál podría ser la ubicación, adicionalmente si no lo encuentra deja realizar el cambio manualmente de la lista de nombres y ubicaciones que tiene la herramienta.
- 
+![](https://github.com/alejamatu03/Salario/blob/main/punto5.png)\
+6.	Para el campo de país y ciudad, Tableau nos da unas sugerencias de cuál podría ser la ubicación, adicionalmente si no lo encuentra deja realizar el cambio manualmente de la lista de nombres y ubicaciones que tiene la herramienta.\
+ ![](https://github.com/alejamatu03/Salario/blob/main/punto6.png)\
 7.	Para las industrias se realizaron grupos para agrupar a las industrias que fueran similares o tuvieran una función similar recortando la cantidad de nombre de este campo
 
 
