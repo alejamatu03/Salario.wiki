@@ -158,3 +158,6 @@ Para realizar la formula se debe buscar en internet la tasa de cambio a Cop de c
 7.	Para las industrias se realizaron grupos para agrupar a las industrias que fueran similares o tuvieran una función similar recortando la cantidad de nombre de este campo
 
 
+## Tablero 
+
+![](https://github.com/alejamatu03/Salario/blob/main/WhatsApp%20Image%202022-02-14%20at%206.36.22%20PM.jpeg)
