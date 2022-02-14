@@ -144,6 +144,7 @@ Procedimientos de limpieza y modelado
 3.	Se estandarizan las monedas que están en el campo “Currency – other”. 
 Ejemplo si la persona coloca “American Dollars” o “ Argentine Pesos” se deben cambias por “USD” y “ARS”
 4.	Para los valores en dólares o en euros que se encuentren de bajo de los 900 se asumen que se debe multiplicar por 1000, por eso se encuentra una fórmula intermedia que realiza este calculo.
+![](https://github.com/alejamatu03/Salario/blob/main/punto4.png)
  
 5.	En tableu, para estandarizar las monedas a pesos colombianos se encuentran la siguiente formula, la cual se debe añadir si entra una moneda nueva 
 Para realizar la formula se debe buscar en internet la tasa de cambio a Cop de cada moneda como se muestra a continuación 
